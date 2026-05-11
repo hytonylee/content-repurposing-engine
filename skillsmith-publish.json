@@ -1,0 +1,22 @@
+{
+  "name": "content-repurposing-engine",
+  "version": "0.2.0",
+  "author": "hytonylee",
+  "category": "marketing",
+  "skill_type": "intermediate",
+  "behavior": "guided",
+  "security_tier": "community",
+  "description": "Repurpose a long-form piece of content into platform-native formats: LinkedIn post, tweet thread, email newsletter blurb, and short-form video script hook. Supports format selector for single-format output.",
+  "tags": [
+    "marketing",
+    "content",
+    "repurposing",
+    "linkedin",
+    "twitter",
+    "newsletter",
+    "video",
+    "social-media",
+    "copywriting"
+  ],
+  "license": "MIT"
+}
