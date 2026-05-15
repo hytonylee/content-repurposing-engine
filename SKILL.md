@@ -1,7 +1,7 @@
 ---
 name: content-repurposing-engine
 description: Repurpose a long-form piece of content into platform-native formats. Use when the user wants to get more mileage from a blog post, article, podcast transcript, or essay. Triggers on phrases like "repurpose this post", "turn this into a LinkedIn post", "make a tweet thread from this", "repurpose my blog", "content repurposing", "turn this article into social posts", "make a newsletter blurb from this", "short-form video script from this article", "just the LinkedIn post", "only the thread".
-author: tonylee
+author: hytonylee
 version: 0.2.0
 category: marketing
 tags: ['claude-skill', 'marketing', 'marketing-content']
